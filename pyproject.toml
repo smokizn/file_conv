@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "file-converter-cli"
+version = "0.1.0"
+description = "Cross-platform file converter CLI for PDF output"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "Pillow>=10.0.0",
+  "reportlab>=4.0.0",
+  "tkinterdnd2>=0.4.2",
+  "pypdf>=5.0.0",
+]
+
+[project.scripts]
+fc = "main:main"

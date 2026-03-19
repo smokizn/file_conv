@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+output/*.pdf
+output/*.jpg
+output/*.jpeg
+output/*.png
+output/*.bmp
+output/*.webp
+output/*.tiff
+output/*.txt
+
+.DS_Store
+Thumbs.db
